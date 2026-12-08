@@ -1,0 +1,19 @@
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# IDE / system
+.idea/
+.vscode/
+.DS_Store

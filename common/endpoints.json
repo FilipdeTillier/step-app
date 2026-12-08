@@ -1,0 +1,54 @@
+{
+  "registerUser": {
+    "method": "POST",
+    "path": "/users/register"
+  },
+  "startWorkout": {
+    "method": "POST",
+    "path": "/workouts/start"
+  },
+  "currentWorkout": {
+    "method": "GET",
+    "path": "/workouts/current"
+  },
+  "stopWorkout": {
+    "method": "POST",
+    "path": "/workouts/{workout_id}/stop"
+  },
+  "dailyStats": {
+    "method": "GET",
+    "path": "/stats/daily"
+  },
+  "listWorkouts": {
+    "method": "GET",
+    "path": "/workouts"
+  },
+  "createPlan": {
+    "method": "POST",
+    "path": "/plans"
+  },
+  "listPlans": {
+    "method": "GET",
+    "path": "/plans"
+  },
+  "getPlan": {
+    "method": "GET",
+    "path": "/plans/{plan_id}"
+  },
+  "deletePlan": {
+    "method": "DELETE",
+    "path": "/plans/{plan_id}"
+  },
+  "logSet": {
+    "method": "POST",
+    "path": "/workouts/{workout_id}/sets"
+  },
+  "workoutSummary": {
+    "method": "GET",
+    "path": "/workouts/{workout_id}/summary"
+  },
+  "listSets": {
+    "method": "GET",
+    "path": "/workouts/{workout_id}/sets"
+  }
+}
